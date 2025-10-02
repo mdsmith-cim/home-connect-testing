@@ -1,0 +1,1 @@
+Some code for examining the messages sent by a Bosch dishwasher.
